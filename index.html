@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidhita Dua — Marketing & Business Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <nav class="nav">
+        <p class="name-label">Vidhita Dua</p>
+        <div class="nav-links">
+          <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="mailto:vidhitadua.vd@gmail.com">Contact</a>
+            <a href="https://www.linkedin.com/in/vidhitadua" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </nav>
+      <h1 class="headline">Portfolio</h1>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2 class="about-heading">Hi, I’m<br>Vidhita</h2>
+    <div class="about-copy">
+      <p class="about-text">I’m a marketing and business analysis student who’s endlessly curious about why people buy what they buy. I’m especially drawn to heritage and luxury brands — how they balance timeless craft with cultural relevance — and I like backing that curiosity with data, not just instinct.</p>
+      <a href="#projects" class="about-link">Get to know me</a>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <p class="section-label projects-label">Featured Projects</p>
+    <p class="projects-subline">Self-initiated case studies exploring brand strategy, content, and campaign planning.</p>
+
+    <div class="project-controls">
+      <div class="project-filters" role="tablist" aria-label="Project filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="campaign">Campaign</button>
+        <button class="filter-btn" data-filter="analysis">Analysis</button>
+        <button class="filter-btn" data-filter="concept">Concept</button>
+      </div>
+    </div>
+
+    <div class="project-grid">
+      <a href="rhode.html" class="project-tile" data-tags="concept campaign">
+        <img src="images/rhode-cover.png" alt="Rhode x Nike campaign cover">
+        <p class="tile-label">Rhode x Nike</p>
+        <p class="tile-tag">Concept Campaign</p>
+      </a>
+      <a href="forest-essentials.html" class="project-tile" data-tags="analysis">
+        <img src="images/forest-cover.jpg" alt="Forest Essentials product campaign cover">
+        <p class="tile-label">Forest Essentials</p>
+        <p class="tile-tag">Social Media Analysis</p>
+      </a>
+      <a href="zepto-cafe.html" class="project-tile" data-tags="campaign">
+        <img src="images/zepto-cover.png" alt="Zepto Café coffee and pastry campaign cover">
+        <p class="tile-label">Zepto Café</p>
+        <p class="tile-tag">Integrated Campaign</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="section-label">Contact</p>
+    <p class="contact-text">Let's talk strategy.</p>
+    <a href="mailto:vidhitadua.vd@gmail.com" class="contact-email">vidhitadua.vd@gmail.com</a>
+    <a href="https://www.linkedin.com/in/vidhitadua" class="contact-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

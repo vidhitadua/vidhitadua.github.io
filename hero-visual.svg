@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="hg" x1="0" x2="1">
+      <stop offset="0" stop-color="#FDF2EF"/>
+      <stop offset="1" stop-color="#FEECE6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#F9F5F3" />
+  <g transform="translate(120,120)">
+    <rect width="1360" height="660" rx="26" fill="#FFF" opacity="0.04" />
+    <circle cx="300" cy="220" r="160" fill="#E6B8B4" opacity="0.12" />
+    <circle cx="1100" cy="420" r="240" fill="#D8A4A0" opacity="0.08" />
+    <text x="60" y="180" font-family="'Bodoni Moda', serif" font-size="120" fill="#D9483A">Work & Stories</text>
+  </g>
+</svg>

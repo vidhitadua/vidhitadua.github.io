@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#FDF2EF"/>
+      <stop offset="1" stop-color="#FEECE6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+  <g transform="translate(60,120)">
+    <rect x="0" y="0" width="1080" height="560" rx="24" fill="#FFF" opacity="0.06" />
+    <text x="40" y="120" font-family="'Bodoni Moda', serif" font-size="80" fill="#D9483A">Rhode × Nike</text>
+    <text x="40" y="200" font-family="'Space Grotesk', sans-serif" font-size="28" fill="#8A4A3A">Concept Campaign — moodboard preview</text>
+  </g>
+</svg>
