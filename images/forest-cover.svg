@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#FFF9F1" />
+  <g transform="translate(80,120)">
+    <rect width="1040" height="560" rx="20" fill="#FFF" opacity="0.04" />
+    <text x="40" y="120" font-family="'Bodoni Moda', serif" font-size="72" fill="#6B4328">Forest Essentials</text>
+    <text x="40" y="200" font-family="'Space Grotesk', sans-serif" font-size="26" fill="#8A7E64">Social Media Analysis — highlights</text>
+  </g>
+</svg>
